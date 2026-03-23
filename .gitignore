@@ -1,0 +1,28 @@
+# Virtual Environment
+venv/
+env/
+*.pyc
+__pycache__/
+
+# Environment variables 
+.env
+*.env
+
+# Vector store data
+chroma_db/
+*.db
+*.sqlite
+
+# IDE
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Uploaded files (if any)
+uploads/
